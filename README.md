@@ -1,0 +1,2 @@
+# structural-civilization-blueprint
+AI 
